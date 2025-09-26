@@ -1,0 +1,7 @@
+# Tokyo firm dealing in semiconductor production equipment explores setting up centre in UP
+
+Lucknow: During a meeting at World Expo 2025, Tokyo Electron Limited (TEL), a leader in semiconductor production equipment, discussed investment opportunities in Uttar Pradesh. TEL's representatives, including Takeshi Okubo, explored potential for establishing a Global Capability Centre (GCC) in UP, citing the state's skilled talent pool, infrastructure, and policies. The discussion focused on semiconductor manufacturing, skill development, and industry collaboration in the Noida region.
+
+UP officials involved included Debjani Chakrabarti, Amit Singh, and Vipin Kumar Jain. The meeting also touched upon cultural and academic collaborations, with Portugal’s University of Guarda proposing partnerships with Indian institutions like BHU and Sampurnanand Sanskrit University through Invest UP, highlighting efforts to strengthen international academic linkages.
+
+Separately, UP's Finance Minister Suresh Khanna met with Osaka Prefectural Assembly representatives to discuss capacity building, youth upskilling, technology exchange, and strengthening Japan-India relations through commercial partnerships.

@@ -1,0 +1,12 @@
+# Applied Materials shares slide nearly 15%
+- Shares fell about 12% after issuing disappointing sales and profit forecast, citing US-China trade dispute concerns.
+- CEO Gary Dickerson noted lower visibility and increased uncertainty due to policy environment.
+- China, accounting for 35% of sales in July, is a growing risk amid US export restrictions.
+- Smaller rivals KLA and Lam Research also saw declines following results.
+- Applied Materials expects Q4 revenue of $6.70 billion (±$500 million), below analysts' estimates of $7.33 billion.
+- The company’s market value could drop by over $18 billion if current losses persist.
+- Q3 revenue rose 8% to $7.30 billion, exceeding estimates.
+- Stock trades at 19x next year's EPS estimate, below ASML, Lam Research, and KLA ratios.
+- The stock has risen 15.7% YTD, outperforming Nasdaq and S&P 500 indices.
+- KLA and Lam Research shares declined 5.5% and 4.3%, respectively, after Applied Materials' results.
+- Analysts attribute demand slowdown in China to timing of spending rather than structural issues.

@@ -1,0 +1,7 @@
+Onto Innovation has announced an agreement to acquire the materials analysis business of Semilab International for $475 million in cash and 706,215 shares of Onto Innovation common stock, valuing the total transaction at approximately $545 million.
+
+The acquisition adds four product lines focused on inline wafer contamination monitoring and materials interface characterization. The portfolio has grown at about 20% CAGR since 2021 and is projected to generate around $130 million in revenue in 2025. Onto intends to enhance customer value by integrating its Ai Diffract modeling engine and leveraging advanced dimensional metrology for faster yield learning in packaging, power semiconductors, and advanced nodes.
+
+This move aligns with Onto’s strategy to focus on high-growth, high-margin segments of the semiconductor supply chain, especially where device complexity is increasing, such as AI chip production. The transaction is expected to be immediately accretive to margins and increase non-GAAP EPS by over 10% in the first year, adding over $130 million to annual revenue. The integration is expected to be smooth, supported by cultural and technical alignment.
+
+Mike Plisinski, CEO of Onto Innovation, stated, “We’re excited to welcome Semilab’s talented materials characterization team. This expands our process control technologies to help customers achieve their yield targets. We see additional technical synergies with our modeling and acoustic metrology technologies to benefit customers.”

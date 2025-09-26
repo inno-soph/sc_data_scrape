@@ -1,0 +1,7 @@
+- Applied Materials shares sank 11% Friday morning despite third-quarter results beating estimates.
+- The company cited macroeconomic uncertainty impacting its business, especially in China.
+- It provided guidance for the current quarter: EPS between $1.91 and $2.31, revenue between $6.20 billion and $7.20 billion, below analyst expectations.
+- CEO Gary Dickerson cited increased macroeconomic and policy uncertainty, affecting visibility.
+- CFO Brice Hill mentioned lower revenue driven by capacity digestion and demand fluctuations in China.
+- Q3 results were strong: EPS at $2.48, revenue up 8% YoY to $7.30 billion, beating estimates.
+- All three segments—Semiconductor Systems, Applied Global Services, and Display—exceeded forecasts.

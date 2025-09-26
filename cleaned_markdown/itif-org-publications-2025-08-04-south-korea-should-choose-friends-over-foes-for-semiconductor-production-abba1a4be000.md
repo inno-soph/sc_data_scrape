@@ -1,0 +1,15 @@
+# South Korea Should Choose Friends Over Foes for Semiconductor Production
+
+South Korea is at a strategic crossroads in the global semiconductor race. As the U.S. refines its export controls and expands its AI alliance strategy, South Korea should shift its semiconductor strategy to lessen reliance on China for raw materials and markets. To remain a trusted partner in the U.S.-led AI alliance and maintain competitiveness, Korea should diversify inputs, restrict advanced exports to China, and strengthen cooperation with the U.S. and allies.
+
+Semiconductors, especially advanced memory chips like HBM and DDR5, are key to Korea’s export economy. In 2024, exports reached $141.9 billion, with China accounting for $46.6 billion (32.8%), the largest market. The U.S. accounted for $10.7 billion (7.5%).
+
+Overreliance on China exposes Korea to market share loss due to Beijing’s efforts for semiconductor self-sufficiency, supported by over $150 billion in public investment, enabling firms like YMTC and CXMT to narrow the gap in NAND and DRAM memory technologies. As these firms improve, Korea’s market share in China may decline, similar to other industries like solar panels and telecommunications, particularly as China phases out foreign chips, jeopardizing Korea’s export volumes.
+
+Korea’s chip production heavily depends on Chinese-sourced raw materials. In 2024, 47.5% of rare earth inputs originated from China, exposing Korea to risks due to Beijing’s control over these resources and export licensing regimes that enable retaliation through license denials, disrupting supply chains for firms like SK Hynix and Samsung, which supply notable AI hardware companies including Nvidia, Microsoft, Broadcom, and Tesla.
+
+To protect its semiconductor industry, Korea should deepen cooperation with the U.S. and allies, focusing on securing inputs through friend-shoring and aligning export controls with U.S. standards. Reducing dependence on Chinese raw materials is seen as vital, with Korea aiming to lower reliance on Chinese imports from 70% to 50% by 2030. The Korean government plans to invest over 55 trillion won (~$37.9 billion) to diversify supply chains and increase domestic raw materials production.
+
+Korea is part of the proposed “Chip 4” alliance with the U.S., Japan, and Taiwan, working on supply chain security and joint procurement of raw materials. It should continue exporting to China, but with export controls aligned to U.S. principles, including prohibiting transfers of dual-use military technologies, thereby slowing China’s technological advance and reinforcing Korea’s trusted partner status.
+
+By reducing dependency on China and strengthening U.S. cooperation, Korea can enhance its export stability, mitigate supply chain disruptions, and position itself as a key player in the global AI infrastructure, framing its semiconductor partnerships within a “chips-for-trade” framework that favors trusted sourcing and aligns with U.S. interests.
